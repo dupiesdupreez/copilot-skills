@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Scratch
+.tmp/
+*.log
+
+# Local Copilot install targets (these are per-project, not catalog source)
+.github/prompts/
+.github/instructions/
